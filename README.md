@@ -1,18 +1,18 @@
 # 문종건 · AI Engineer Portfolio
 
-RAG, Search, Ranking, Reinforcement Learning을 실험에서 서비스까지 연결한 프로젝트를 정리한 개인 포트폴리오입니다.
+경로 추천과 영어 논문 RAG 프로젝트, 결과 수치와 AI 활용 사례를 정리한 개인 포트폴리오입니다.
 
 🔗 **Live**: https://lxnx-hn.github.io  
 ✉️ **Contact**: lxnx.kiki@gmail.com
 
 ## 사이트 구성
 
-- Selected Work — 대표 프로젝트 3개 요약
-- Experience & Education — KT디지털인재장학생 활동, 프로젝트 기술 리더 역할, 전공 및 이력
-- Project Case Studies — 동넷, Cube-RAG, CODE BLUE 대표 3개 프로젝트의 상세 과정과 근거
-- RAG를 다뤄온 과정 — 창업지원 RAG와 Hot's POD의 역할·핵심 판단·결과를 함께 보여주고 Cube-RAG 졸업논문 연구로 연결
-- AI in Development — AI를 설계·구현·검토·검증에 사용하는 방식
-- Working Stack / Working Notes
+- 히어로: 역할 소개와 대표 결과 2줄
+- 프로젝트: 동넷, Cube-RAG. 한 줄 소개, 대표 수치, 맡은 일, 주요 결정 2개, 관련 커밋
+- AI 활용: 프로젝트 3개에서 AI에 맡긴 일과 제가 확인하고 정한 것을 나눈 표
+- 활동과 학력: KT디지털인재장학생 활동, 학력, 병역
+- 그 밖의 프로젝트: 창업지원 RAG 챗봇, Hot's POD, CODE BLUE, KB 아파트 매매가격지수 예측, TMDb 멀티모달 장르 분류
+- 기술
 
 ## 로컬 확인
 
@@ -32,4 +32,7 @@ python -m http.server 4173 -d dist
 
 ## 콘텐츠 원칙
 
-대표 3개 프로젝트 상세는 `소개 → 시각 자료/구조 → 내가 맡은 부분 → Tech Stack → 프로젝트에서 고민했던 지점 → 확인한 결과 → Evidence → 관련 코드` 순서로 구성합니다. Hot's POD와 첫 RAG 프로젝트는 별도 RAG 성장 섹션에서 연결합니다.
+- 수치는 각 프로젝트 저장소의 커밋, README, 보고서에서 확인한 값만 씁니다.
+- 대표 프로젝트 카드는 `소개 → 대표 수치 → 맡은 일 → 세부 수치·기술 → 주요 결정 → 자료·관련 커밋` 순서입니다.
+- 오류 메시지나 구조 변경 같은 과정은 각 프로젝트 저장소에 두고, 포트폴리오에는 한두 문장과 링크만 둡니다.
+- 프로젝트 이미지는 각 저장소 원본을 줄여 `assets/projects/`에 WebP로 두고, 이미지를 누르면 원본이 열립니다.

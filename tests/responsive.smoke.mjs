@@ -44,22 +44,32 @@ try {
     page.on("pageerror", (error) => runtimeErrors.push(error.message));
 
     await page.goto(baseUrl, { waitUntil: "domcontentloaded" });
-    await page.waitForSelector(".selected-card");
+    await page.waitForSelector(".project-chapter");
 
-    assert.equal(
-      await page.locator(".selected-card").count(),
-      3,
-      `${viewport.name}: expected three selected projects`,
-    );
     assert.equal(
       await page.locator(".project-chapter").count(),
       3,
-      `${viewport.name}: expected three flagship case studies`,
+      `${viewport.name}: expected three featured projects`,
     );
     assert.equal(
-      await page.locator(".rag-journey-card").count(),
-      2,
-      `${viewport.name}: expected two RAG growth cards`,
+      await page.locator(".other-card").count(),
+      6,
+      `${viewport.name}: expected six other project cards`,
+    );
+    assert.equal(
+      await page.locator(".hero-results li").count(),
+      3,
+      `${viewport.name}: expected three hero result lines`,
+    );
+    assert.equal(
+      await page.locator(".ai-table tbody tr").count(),
+      3,
+      `${viewport.name}: expected three AI cases`,
+    );
+    assert.equal(
+      await page.locator(".decision-item").count(),
+      9,
+      `${viewport.name}: expected nine visible decisions`,
     );
 
     const horizontalOverflow = await page.evaluate(() => ({
@@ -71,13 +81,7 @@ try {
       `${viewport.name}: horizontal overflow detected (${JSON.stringify(horizontalOverflow)})`,
     );
 
-    await page.waitForFunction(
-      () => [...document.querySelectorAll(".selected-image img")]
-        .every((img) => img.complete && img.naturalWidth > 0),
-      { timeout: 15_000 },
-    );
-
-    const projectMedia = page.locator(".project-media-frame img, .rag-journey-media img");
+    const projectMedia = page.locator(".project-media-frame img");
     for (let index = 0; index < await projectMedia.count(); index += 1) {
       const image = projectMedia.nth(index);
       await image.scrollIntoViewIfNeeded();
@@ -102,12 +106,11 @@ try {
       );
     }
 
-    if (viewport.width <= 1100) {
-      const hotPod = page.locator(".rag-journey-card").filter({ hasText: "Hot's POD" });
-      const columns = await hotPod.locator(".diagram-flow").evaluate(
-        (element) => getComputedStyle(element).gridTemplateColumns.split(" ").filter(Boolean).length,
+    if (viewport.width <= 760) {
+      const headerHidden = await page.locator(".ai-table thead").evaluate(
+        (element) => getComputedStyle(element).display === "none",
       );
-      assert.equal(columns, 1, `${viewport.name}: Hot's POD pipeline should fold to one column`);
+      assert.ok(headerHidden, `${viewport.name}: AI table should stack as cards`);
     }
 
     assert.deepEqual(runtimeErrors, [], `${viewport.name}: browser runtime errors`);

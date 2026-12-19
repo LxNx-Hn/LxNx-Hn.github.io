@@ -18,8 +18,11 @@ const staticFiles = [
   "script.js",
   "data/projects.js",
   "assets/og.png",
-  "assets/mrag-selected.svg",
   "assets/favicon.svg",
+  "assets/projects/dongnet-route-compare.webp",
+  "assets/projects/dongnet-route-detail.webp",
+  "assets/projects/cube-rag-research-setting.webp",
+  "assets/projects/startup-rag-responsive.webp",
 ];
 
 for (const file of staticFiles) {

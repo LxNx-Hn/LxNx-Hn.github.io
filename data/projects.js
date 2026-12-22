@@ -242,7 +242,7 @@ export const projects = [
     "notes": [
       {
         "title": "분류 라벨은 생성 초반에 정하기",
-        "text": "2025년 8월에는 분류를 가볍게 하려고, 생성 초반 몇 단계에서 라벨을 정하는 방식을 검토했습니다. 후보는 선택지 로짓 합산, 최고 로짓 선택, 생성된 A~D 글자 읽기였습니다. POC 기준을 가장 간단하게 통과한 글자 읽기 방식을 썼고, 출력 토큰은 4개로 제한했습니다.",
+        "text": "2025년 8월에는 분류를 가볍게 하려고, 생성 초반 몇 단계에서 라벨을 정하는 방식을 검토했습니다. 후보는 선택지 로짓 합산, 최고 로짓 선택, 생성된 A~D 글자 읽기였습니다. POC 기준인 1초 이내 분류를 가장 간단하게 통과한 글자 읽기 방식을 썼고, 출력 토큰은 4개로 제한했습니다.",
         "link": {
           "label": "labeling.py",
           "url": "https://github.com/LxNx-Hn/chatbot-with-kt-dgucenter/blob/52269ceb61332a532e24cc8bf48794181c01ba86/DSL_CHAT_BOT/backend/services/labeling.py"

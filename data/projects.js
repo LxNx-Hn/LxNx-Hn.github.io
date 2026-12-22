@@ -2,7 +2,7 @@ export const projects = [
   {
     "slug": "dongnet",
     "title": "동넷",
-    "repo": "https://github.com/LxNx-Hn/KT-10",
+    "repo": "https://github.com/Lunar-KiKi/KT-10",
     "meta": [
       "KT 디지털인재장학생 · 한국교통안전공단 협업",
       "AI Team Lead",
@@ -30,7 +30,7 @@ export const projects = [
         "text": "실제 경로와 대조하자 일부 직행버스가 후보에서 빠져 있었습니다. BIMS와 TMAP에 함께 나온 노선은 버스 번호가 같고 출발·도착 정류장명이나 좌표가 맞으면 하나로 합쳤습니다.",
         "link": {
           "label": "12e4b37",
-          "url": "https://github.com/LxNx-Hn/KT-10/commit/12e4b37bcb4f5564894718b5634636911e77ee0c"
+          "url": "https://github.com/Lunar-KiKi/KT-10/commit/12e4b37bcb4f5564894718b5634636911e77ee0c"
         }
       },
       {
@@ -38,7 +38,7 @@ export const projects = [
         "text": "후보를 처음부터 화면 개수(5개)로 자르자 특정 프로필에 맞는 직행 경로가 빠졌습니다.",
         "link": {
           "label": "c69be12",
-          "url": "https://github.com/LxNx-Hn/KT-10/commit/c69be12b69936cb64b27839ac024a0b6a6793ad9"
+          "url": "https://github.com/Lunar-KiKi/KT-10/commit/c69be12b69936cb64b27839ac024a0b6a6793ad9"
         }
       },
       {
@@ -46,7 +46,7 @@ export const projects = [
         "text": "계단 수, 엘리베이터, 저상버스 정보는 확인된 경로가 없어 평가 계산에서 뺐습니다. 정류장 순서만 있는 BIMS 노선은 지도에 추정 이동선을 그리지 않았습니다.",
         "link": {
           "label": "ec3d39a",
-          "url": "https://github.com/LxNx-Hn/KT-10/commit/ec3d39a4603e5a30bfeaa2183da21b14b66ab8c2"
+          "url": "https://github.com/Lunar-KiKi/KT-10/commit/ec3d39a4603e5a30bfeaa2183da21b14b66ab8c2"
         }
       }
     ],
@@ -66,14 +66,14 @@ export const projects = [
       "items": [
         {
           "src": "./assets/projects/dongnet-route-compare.webp",
-          "source": "https://raw.githubusercontent.com/LxNx-Hn/KT-10/main/presentation/public/app/kt-route-compare.png",
+          "source": "https://raw.githubusercontent.com/Lunar-KiKi/KT-10/main/presentation/public/app/kt-route-compare.png",
           "alt": "동넷 추천 경로 비교 화면",
           "caption": "추천 경로 비교",
           "sourceSha": "ce52a5e67ede0bd7ad233f1924404aa567ea2b39"
         },
         {
           "src": "./assets/projects/dongnet-route-detail.webp",
-          "source": "https://raw.githubusercontent.com/LxNx-Hn/KT-10/main/presentation/public/app/kt-route-detail.png",
+          "source": "https://raw.githubusercontent.com/Lunar-KiKi/KT-10/main/presentation/public/app/kt-route-detail.png",
           "alt": "동넷 경로 상세 정보 화면",
           "caption": "경로 상세와 접근성 정보",
           "sourceSha": "f2b87c354834d6c7b79ae78718babd9abcb3f080"
@@ -83,40 +83,40 @@ export const projects = [
     "links": [
       {
         "label": "단순 정렬 기준선 비교",
-        "url": "https://github.com/LxNx-Hn/KT-10/blob/main/ai/docs/BASELINE_EVALUATION.md#단순-정렬-기준선과-비교"
+        "url": "https://github.com/Lunar-KiKi/KT-10/blob/main/ai/docs/BASELINE_EVALUATION.md#단순-정렬-기준선과-비교"
       },
       {
         "label": "발표 화면 (2026.08.25 발표 당시)",
-        "url": "https://lxnx-hn.github.io/KT-10/"
+        "url": "https://lunar-kiki.github.io/KT-10/"
       }
     ],
     "commits": [
       {
         "label": "프로필 평가표",
         "sha": "32aacbd",
-        "url": "https://github.com/LxNx-Hn/KT-10/commit/32aacbd603abb466d0f4fa1b4ace037ca33750fd"
+        "url": "https://github.com/Lunar-KiKi/KT-10/commit/32aacbd603abb466d0f4fa1b4ace037ca33750fd"
       },
       {
         "label": "학습 라벨 6,822개",
         "sha": "ec3d39a",
-        "url": "https://github.com/LxNx-Hn/KT-10/commit/ec3d39a4603e5a30bfeaa2183da21b14b66ab8c2"
+        "url": "https://github.com/Lunar-KiKi/KT-10/commit/ec3d39a4603e5a30bfeaa2183da21b14b66ab8c2"
       },
       {
         "label": "XGBRanker 재학습 (현재 모델)",
         "sha": "bcb1e94",
-        "url": "https://github.com/LxNx-Hn/KT-10/commit/bcb1e94b967f422c6ed7c46deb05d9520d5bfd8d"
+        "url": "https://github.com/Lunar-KiKi/KT-10/commit/bcb1e94b967f422c6ed7c46deb05d9520d5bfd8d"
       },
       {
         "label": "후보 10개 비교",
         "sha": "c69be12",
-        "url": "https://github.com/LxNx-Hn/KT-10/commit/c69be12b69936cb64b27839ac024a0b6a6793ad9"
+        "url": "https://github.com/Lunar-KiKi/KT-10/commit/c69be12b69936cb64b27839ac024a0b6a6793ad9"
       }
     ]
   },
   {
     "slug": "cube-rag",
     "title": "Cube-RAG",
-    "repo": "https://github.com/LxNx-Hn/M_RAG",
+    "repo": "https://github.com/Lunar-KiKi/M_RAG",
     "meta": [
       "졸업논문",
       "2026.11 제출"
@@ -141,7 +141,7 @@ export const projects = [
         "text": "질문 60개를 기준 조건과 짝지어 95% 신뢰구간과 Wilcoxon 검정으로 비교했습니다. 답변 관련성에서 기준보다 유의하게 높은 조건은 HyDE 단독뿐이었습니다.",
         "link": {
           "label": "유의성 검정 보고서",
-          "url": "https://github.com/LxNx-Hn/M_RAG/blob/main/experiments/reports/paired_significance_60q_KO.md"
+          "url": "https://github.com/Lunar-KiKi/M_RAG/blob/main/experiments/reports/paired_significance_60q_KO.md"
         }
       },
       {
@@ -149,7 +149,7 @@ export const projects = [
         "text": "기법을 두 개 이상 묶은 4개 조건은 답변 관련성이 모두 HyDE 하나만 쓴 조건보다 낮았습니다.",
         "link": {
           "label": "졸업자격실험보고서",
-          "url": "https://github.com/LxNx-Hn/M_RAG/blob/main/FINALDOCS/DELIVERY/GRADUATION_REPORT_60Q_FINAL.pdf"
+          "url": "https://github.com/Lunar-KiKi/M_RAG/blob/main/FINALDOCS/DELIVERY/GRADUATION_REPORT_60Q_FINAL.pdf"
         }
       },
       {
@@ -157,7 +157,7 @@ export const projects = [
         "text": "처음 구현한 SCD는 한국어 비율에 효과가 없었습니다(평균 변화 −0.014). 다시 구현한 뒤에는 중간 실험(질문 19개)의 SCD 적용·미적용 답변 76쌍 중 68쌍에서 한국어 비율이 올랐습니다.",
         "link": {
           "label": "재실험 보고서",
-          "url": "https://github.com/LxNx-Hn/M_RAG/blob/main/experiments/reports/reference_scd_rerun_report_KO.md"
+          "url": "https://github.com/Lunar-KiKi/M_RAG/blob/main/experiments/reports/reference_scd_rerun_report_KO.md"
         }
       }
     ],
@@ -176,7 +176,7 @@ export const projects = [
       "items": [
         {
           "src": "./assets/projects/cube-rag-research-setting.webp",
-          "source": "https://raw.githubusercontent.com/LxNx-Hn/M_RAG/main/FINALDOCS/FIGURES/fig1_1_research_setting.png",
+          "source": "https://raw.githubusercontent.com/Lunar-KiKi/M_RAG/main/FINALDOCS/FIGURES/fig1_1_research_setting.png",
           "alt": "RAG의 검색 단계와 생성 단계에서 HyDE, CAD, SCD가 적용되는 위치",
           "caption": "HyDE · CAD · SCD 적용 위치",
           "sourceSha": "5612edc12801bb0283bffd25c69b2df3f53f9eaa"
@@ -186,40 +186,40 @@ export const projects = [
     "links": [
       {
         "label": "졸업자격실험보고서 PDF",
-        "url": "https://github.com/LxNx-Hn/M_RAG/blob/main/FINALDOCS/DELIVERY/GRADUATION_REPORT_60Q_FINAL.pdf"
+        "url": "https://github.com/Lunar-KiKi/M_RAG/blob/main/FINALDOCS/DELIVERY/GRADUATION_REPORT_60Q_FINAL.pdf"
       },
       {
         "label": "A1 포스터 PDF",
-        "url": "https://github.com/LxNx-Hn/M_RAG/blob/main/FINALDOCS/POSTER/FINAL/M_RAG_A1_FINAL_PRINT.pdf"
+        "url": "https://github.com/Lunar-KiKi/M_RAG/blob/main/FINALDOCS/POSTER/FINAL/M_RAG_A1_FINAL_PRINT.pdf"
       }
     ],
     "commits": [
       {
         "label": "처음 구현한 SCD 재검증",
         "sha": "4a9f33a",
-        "url": "https://github.com/LxNx-Hn/M_RAG/commit/4a9f33afd5b7f7cb5f29713465f47ad9c013fe7a"
+        "url": "https://github.com/Lunar-KiKi/M_RAG/commit/4a9f33afd5b7f7cb5f29713465f47ad9c013fe7a"
       },
       {
         "label": "원 논문 방식 SCD",
         "sha": "34c328e",
-        "url": "https://github.com/LxNx-Hn/M_RAG/commit/34c328e62ab043d8520515da96c98ce59e65ccf8"
+        "url": "https://github.com/Lunar-KiKi/M_RAG/commit/34c328e62ab043d8520515da96c98ce59e65ccf8"
       },
       {
         "label": "채점 모델 교차 평가",
         "sha": "ae5b64e",
-        "url": "https://github.com/LxNx-Hn/M_RAG/commit/ae5b64e87b5ae4c02c2bfa80da0ec4ced068bfcb"
+        "url": "https://github.com/Lunar-KiKi/M_RAG/commit/ae5b64e87b5ae4c02c2bfa80da0ec4ced068bfcb"
       },
       {
         "label": "최종 논문·포스터 (질문 60개)",
         "sha": "f62b7ff",
-        "url": "https://github.com/LxNx-Hn/M_RAG/commit/f62b7fff6387efe9cf9b823a080b6ad0a5000a85"
+        "url": "https://github.com/Lunar-KiKi/M_RAG/commit/f62b7fff6387efe9cf9b823a080b6ad0a5000a85"
       }
     ]
   },
   {
     "slug": "startup-rag",
     "title": "창업지원 RAG 챗봇",
-    "repo": "https://github.com/LxNx-Hn/chatbot-with-kt-dgucenter",
+    "repo": "https://github.com/Lunar-KiKi/chatbot-with-kt-dgucenter",
     "meta": [
       "KT 디지털인재장학생 · 대구광역시 협업",
       "Project Leader · Technical Lead",
@@ -245,7 +245,7 @@ export const projects = [
         "text": "2025년 8월에는 분류를 가볍게 하려고, 생성 초반 몇 단계에서 라벨을 정하는 방식을 검토했습니다. 후보는 선택지 로짓 합산, 최고 로짓 선택, 생성된 A~D 글자 읽기였습니다. POC 기준인 1초 이내 분류를 가장 간단하게 통과한 글자 읽기 방식을 썼고, 출력 토큰은 4개로 제한했습니다.",
         "link": {
           "label": "labeling.py",
-          "url": "https://github.com/LxNx-Hn/chatbot-with-kt-dgucenter/blob/52269ceb61332a532e24cc8bf48794181c01ba86/DSL_CHAT_BOT/backend/services/labeling.py"
+          "url": "https://github.com/Lunar-KiKi/chatbot-with-kt-dgucenter/blob/52269ceb61332a532e24cc8bf48794181c01ba86/DSL_CHAT_BOT/backend/services/labeling.py"
         }
       },
       {
@@ -253,7 +253,7 @@ export const projects = [
         "text": "창업 답변의 연도별 통계와 대표 사업장은 검색한 데이터를 그대로 목록으로 넣었습니다. LLM에는 통계 해석, 창업 조언, 요약만 맡겼습니다.",
         "link": {
           "label": "startup_service.py",
-          "url": "https://github.com/LxNx-Hn/chatbot-with-kt-dgucenter/blob/52269ceb61332a532e24cc8bf48794181c01ba86/DSL_CHAT_BOT/backend/services/startup_service.py"
+          "url": "https://github.com/Lunar-KiKi/chatbot-with-kt-dgucenter/blob/52269ceb61332a532e24cc8bf48794181c01ba86/DSL_CHAT_BOT/backend/services/startup_service.py"
         }
       },
       {
@@ -261,7 +261,7 @@ export const projects = [
         "text": "질문에 나온 업종은 동의어 사전으로 먼저 찾았습니다. 그 업종의 최근 통계를 임베딩 검색 결과보다 앞에 넣었습니다.",
         "link": {
           "label": "startup_service.py",
-          "url": "https://github.com/LxNx-Hn/chatbot-with-kt-dgucenter/blob/52269ceb61332a532e24cc8bf48794181c01ba86/DSL_CHAT_BOT/backend/services/startup_service.py"
+          "url": "https://github.com/Lunar-KiKi/chatbot-with-kt-dgucenter/blob/52269ceb61332a532e24cc8bf48794181c01ba86/DSL_CHAT_BOT/backend/services/startup_service.py"
         }
       }
     ],
@@ -280,7 +280,7 @@ export const projects = [
       "items": [
         {
           "src": "./assets/projects/startup-rag-responsive.webp",
-          "source": "https://raw.githubusercontent.com/LxNx-Hn/chatbot-with-kt-dgucenter/main/ops/images/Screenshot/%EB%B0%98%EC%9D%91%ED%98%95UI.png",
+          "source": "https://raw.githubusercontent.com/Lunar-KiKi/chatbot-with-kt-dgucenter/main/ops/images/Screenshot/%EB%B0%98%EC%9D%91%ED%98%95UI.png",
           "alt": "태블릿과 휴대폰에서 연 창업지원 챗봇 화면. 카테고리 선택 안내와 트렌드 답변",
           "caption": "태블릿·휴대폰 화면",
           "sourceSha": "2943dd623db082667af7b2fca4f24f7f30f6aa8e"
@@ -290,24 +290,24 @@ export const projects = [
     "links": [
       {
         "label": "시연 영상 (mp4 다운로드, 27MB)",
-        "url": "https://github.com/LxNx-Hn/chatbot-with-kt-dgucenter/blob/main/ops/presentations/%EC%8B%9C%EC%97%B0%EC%98%81%EC%83%81.mp4"
+        "url": "https://github.com/Lunar-KiKi/chatbot-with-kt-dgucenter/blob/main/ops/presentations/%EC%8B%9C%EC%97%B0%EC%98%81%EC%83%81.mp4"
       }
     ],
     "commits": [
       {
         "label": "분류기와 카테고리별 답변 (2025.08 데모)",
         "sha": "52269ce",
-        "url": "https://github.com/LxNx-Hn/chatbot-with-kt-dgucenter/commit/52269ceb61332a532e24cc8bf48794181c01ba86"
+        "url": "https://github.com/Lunar-KiKi/chatbot-with-kt-dgucenter/commit/52269ceb61332a532e24cc8bf48794181c01ba86"
       },
       {
         "label": "Cloud Run·Netlify 배포",
         "sha": "d111c15",
-        "url": "https://github.com/LxNx-Hn/chatbot-with-kt-dgucenter/commit/d111c15ac7754c3cc96824f891d5e613a0efe532"
+        "url": "https://github.com/Lunar-KiKi/chatbot-with-kt-dgucenter/commit/d111c15ac7754c3cc96824f891d5e613a0efe532"
       },
       {
         "label": "Cloud Run 비용 설정",
         "sha": "3f2a33c",
-        "url": "https://github.com/LxNx-Hn/chatbot-with-kt-dgucenter/commit/3f2a33c9a92b619555850751005f9bae8d32be9f"
+        "url": "https://github.com/Lunar-KiKi/chatbot-with-kt-dgucenter/commit/3f2a33c9a92b619555850751005f9bae8d32be9f"
       }
     ]
   }
@@ -317,7 +317,7 @@ export const otherProjects = [
   {
     "slug": "code-blue",
     "title": "CODE BLUE",
-    "repo": "https://github.com/LxNx-Hn/AI_FinalTerm",
+    "repo": "https://github.com/Lunar-KiKi/AI_FinalTerm",
     "meta": [
       "2026-1 인공지능 수업"
     ],
@@ -335,7 +335,7 @@ export const otherProjects = [
     "links": [
       {
         "label": "1M 스텝 학습 결과 보고서",
-        "url": "https://github.com/LxNx-Hn/AI_FinalTerm/blob/main/docs/rl_final/PPO_1M_CLEAR_FINAL_REPORT.md"
+        "url": "https://github.com/Lunar-KiKi/AI_FinalTerm/blob/main/docs/rl_final/PPO_1M_CLEAR_FINAL_REPORT.md"
       },
       {
         "label": "에이전트 플레이 영상 (100K→1M, YouTube)",
@@ -350,7 +350,7 @@ export const otherProjects = [
   {
     "slug": "gan-vfls",
     "title": "GAN 학습 안정화 실험 (가설 기각)",
-    "repo": "https://github.com/LxNx-Hn/gan-vfls-stability",
+    "repo": "https://github.com/Lunar-KiKi/gan-vfls-stability",
     "meta": [
       "2026.03–04"
     ],
@@ -371,7 +371,7 @@ export const otherProjects = [
   {
     "slug": "kb-apartment-price-forecast",
     "title": "KB 아파트 매매가격지수 예측",
-    "repo": "https://github.com/LxNx-Hn/kb-apartment-price-forecast",
+    "repo": "https://github.com/Lunar-KiKi/kb-apartment-price-forecast",
     "meta": [
       "2026-1 인공지능 수업"
     ],
@@ -391,7 +391,7 @@ export const otherProjects = [
   {
     "slug": "lol-win-prediction",
     "title": "LoL 15분 데이터 승패 예측",
-    "repo": "https://github.com/LxNx-Hn/DataScience_3-1",
+    "repo": "https://github.com/Lunar-KiKi/DataScience_3-1",
     "meta": [
       "데이터과학 수업"
     ],
@@ -450,7 +450,7 @@ export const otherProjects = [
   {
     "slug": "tmdb-multimodal-genre-classification",
     "title": "TMDb 멀티모달 장르 분류",
-    "repo": "https://github.com/LxNx-Hn/tmdb-multimodal-genre-classification",
+    "repo": "https://github.com/Lunar-KiKi/tmdb-multimodal-genre-classification",
     "meta": [
       "2026-1 인공지능 수업"
     ],

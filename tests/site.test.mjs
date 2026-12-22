@@ -12,15 +12,15 @@ const exists = (path) => stat(resolve(root, path)).then(() => true, () => false)
 const byTitle = (title) => [...projects, ...otherProjects].find((project) => project.title === title);
 
 const verifiedRepositories = new Set([
-  "https://github.com/LxNx-Hn/KT-10",
-  "https://github.com/LxNx-Hn/M_RAG",
-  "https://github.com/LxNx-Hn/AI_FinalTerm",
-  "https://github.com/LxNx-Hn/chatbot-with-kt-dgucenter",
+  "https://github.com/Lunar-KiKi/KT-10",
+  "https://github.com/Lunar-KiKi/M_RAG",
+  "https://github.com/Lunar-KiKi/AI_FinalTerm",
+  "https://github.com/Lunar-KiKi/chatbot-with-kt-dgucenter",
   "https://github.com/lh7721004/Hot-s-Pod",
-  "https://github.com/LxNx-Hn/kb-apartment-price-forecast",
-  "https://github.com/LxNx-Hn/tmdb-multimodal-genre-classification",
-  "https://github.com/LxNx-Hn/DataScience_3-1",
-  "https://github.com/LxNx-Hn/gan-vfls-stability",
+  "https://github.com/Lunar-KiKi/kb-apartment-price-forecast",
+  "https://github.com/Lunar-KiKi/tmdb-multimodal-genre-classification",
+  "https://github.com/Lunar-KiKi/DataScience_3-1",
+  "https://github.com/Lunar-KiKi/gan-vfls-stability",
 ]);
 
 test("project data stays inside the verified public repository set", () => {
@@ -55,7 +55,7 @@ test("project data stays inside the verified public repository set", () => {
     const repoName = project.repo.split("/").pop();
     for (const item of project.media?.items || []) {
       assert.match(item.src, /^\.\/assets\/projects\/[a-z0-9-]+\.webp$/);
-      assert.ok(item.source.startsWith(`https://raw.githubusercontent.com/LxNx-Hn/${repoName}/`), `${project.title}: image source outside its repository`);
+      assert.ok(item.source.startsWith(`https://raw.githubusercontent.com/Lunar-KiKi/${repoName}/`), `${project.title}: image source outside its repository`);
       assert.ok(item.alt && item.caption);
     }
   }
@@ -181,7 +181,7 @@ test("AI table shows three real cases with verified commit links", async () => {
   assert.ok(cubeRow.includes("중간 실험"));
   assert.equal(cubeRow.includes("같은 하락이 나오지 않아"), false);
   assert.ok(codeBlueRow.includes("+104") && codeBlueRow.includes("+51"));
-  assert.ok(html.includes("https://github.com/LxNx-Hn/M_RAG/blob/main/AGENTS.md"));
+  assert.ok(html.includes("https://github.com/Lunar-KiKi/M_RAG/blob/main/AGENTS.md"));
 });
 
 test("other projects follow the planned order", () => {
@@ -292,7 +292,7 @@ test("Dongnet states that its ranking score uses LLM-based labels, not user vali
 test("Dongnet presentation links to the verified Pages deployment", () => {
   const dongnet = byTitle("동넷");
   const presentation = dongnet.links.find((link) => link.label === "발표 화면 (2026.08.25 발표 당시)");
-  assert.equal(presentation?.url, "https://lxnx-hn.github.io/KT-10/");
+  assert.equal(presentation?.url, "https://lunar-kiki.github.io/KT-10/");
   assert.equal(dongnet.links.some((link) => link.url.includes("/tree/main/presentation")), false);
 });
 

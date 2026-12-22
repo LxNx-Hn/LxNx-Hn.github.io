@@ -24,7 +24,7 @@
 ## 1. 전체 폴더 구조
 
 ```
-LxNx-Hn.github.io/
+Lunar-KiKi.github.io/
 │
 ├── index.html              ← 홈 페이지 (프로필 사이드바 + 섹션 버튼)
 │
@@ -473,7 +473,7 @@ Notes 페이지에만 사용되는 공통 템플릿입니다. 수정 시 모든 
 
 이 레포지토리는 GitHub Pages로 자동 배포됩니다.
 
-- **배포 URL**: `https://lxnx-hn.github.io`
+- **배포 URL**: `https://lunar-kiki.github.io`
 - **배포 트리거**: `main` 브랜치에 push 시 자동 빌드·배포
 - **Jekyll 설정**: `_config.yml` (title, url, baseurl 등)
 
@@ -488,7 +488,7 @@ Notes 페이지에만 사용되는 공통 템플릿입니다. 수정 시 모든 
 title: KIKI Archive
 description: AI공부 기록 + 프로젝트정리
 baseurl: ""
-url: "https://lxnx-hn.github.io"
+url: "https://lunar-kiki.github.io"
 ```
 
 ---

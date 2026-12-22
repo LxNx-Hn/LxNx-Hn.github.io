@@ -2,7 +2,7 @@
 
 경로 추천과 영어 논문 RAG 프로젝트, 결과 수치와 AI 활용 사례를 정리한 개인 포트폴리오입니다.
 
-🔗 **Live**: https://lxnx-hn.github.io  
+🔗 **Live**: https://lunar-kiki.github.io  
 ✉️ **Contact**: lxnx.kiki@gmail.com
 
 ## 사이트 구성

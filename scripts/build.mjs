@@ -39,7 +39,7 @@ if (configuredBaseUrl) {
   if (baseUrl.protocol !== "https:" && baseUrl.hostname !== "127.0.0.1" && baseUrl.hostname !== "localhost") {
     throw new Error("SITE_BASE_URL must use HTTPS outside local development.");
   }
-  html = html.replaceAll("https://lxnx-hn.github.io", baseUrl.href.replace(/\/$/, ""));
+  html = html.replaceAll("https://lunar-kiki.github.io", baseUrl.href.replace(/\/$/, ""));
 }
 
 await writeFile(resolve(dist, "index.html"), html, "utf8");
